@@ -1,16 +1,20 @@
-## Hi there 👋
+## Hi, I'm Zay
 
-<!--
-**zgraylinqd/zgraylinqd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build AI tools, agents and automations.
 
-Here are some ideas to get you started:
+### Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Zay's Crypto Trading Bot**  
+An AI trading bot that runs 24/7, testing strategies and tracking every trade.  
+Live dashboard: https://zays-crypto-trading-bot.pages.dev
+
+**Atlas**  
+An AI product assistant that answers questions for sales reps and dealers.  
+Live: https://sparkd-atlas.pages.dev/dealer
+
+The code for these projects is private.
+
+### Connect
+
+LinkedIn: https://www.linkedin.com/in/zaheergray/  
+Site: https://zayaidev.netlify.app
