@@ -18,3 +18,6 @@ The code for these projects is private.
 
 LinkedIn: https://www.linkedin.com/in/zaheergray/  
 Site: https://zayaidev.netlify.app
+### Support
+
+If you enjoy my work, you can support it here: [♥ Support my work](https://github.com/sponsors/zgraylinqd)
