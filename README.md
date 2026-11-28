@@ -1,4 +1,4 @@
-## Hi, I'm Zay
+## Hi, I'm Zaheer Gray (Zay)
 
 I build AI tools, agents and automations.
 
