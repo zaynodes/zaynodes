@@ -9,7 +9,7 @@ An AI trading bot that runs 24/7, testing strategies and tracking every trade.
 Live dashboard: https://bot.zaynodes.dev
 
 **Atlas Platform**  
-An AI product assistant that answers questions for sales reps and dealers.  
+A multi-tenant AI assistant platform for companies that sell more than one product. Each company gets its own secure, branded assistant that answers questions for its sales team and customers from its own content.  
 Learn more: https://zaynodes.dev/#atlas
 
 The code for these projects is private.
